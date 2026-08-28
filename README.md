@@ -4,8 +4,11 @@
 
 ### 💻 Computer Engineering Student | AI & Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00AEEF&center=true&vCenter=true&width=700&lines=AI+%26+LLM+Enthusiast;Software+Developer;Python+%26+Java+Programmer;Building+Real-World+Projects;Always+Learning+%26+Building+🚀" alt="Typing SVG" />
-
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00AEEF&center=true&vCenter=true&width=700&lines=AI+%26+LLM+Enthusiast;Software+Developer;Python+%26+Java+Programmer;Building+Real-World+Projects;Always+Learning+%26+Building" alt="Typing SVG" />
+  </a>
+</p>
 <br>
 
 <a href="https://github.com/GaneshK07CS">
@@ -177,22 +180,12 @@ Thought Bliss Solutions
 
 # 📊 GitHub Statistics
 
-<div align="center">
+<h2 align="center">📊 GitHub Statistics</h2>
 
-<img src="https://github-readme-stats.vercel.app/api?username=GaneshK07CS&show_icons=true&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshK07CS&layout=compact&hide_border=true" height="180" alt="Top Languages"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=GaneshK07CS&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=GaneshK07CS" alt="GitHub Streak" />
+</p>
 ---
 
 # 🌱 Currently Learning
