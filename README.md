@@ -182,6 +182,19 @@ Thought Bliss Solutions
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GaneshK07CS" alt="GitHub Activity">
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GaneshK07CS" height="180" alt="GitHub Statistics">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GaneshK07CS" height="180" alt="Repositories by Language">
+</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=GaneshK07CS" alt="GitHub Streak" />
